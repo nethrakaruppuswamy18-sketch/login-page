@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  
+  --color-netflix-red: #e50815;
+  --color-netflix-dark-red: #b81d24;
+  --color-netflix-charcoal: #141414;
+  --color-netflix-gray: #1f1f1f;
+  
+  --animate-fade-in: fade-in 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  --animate-ripple: ripple 1s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Custom scrollbar matching styling theme */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #141414;
+}
+::-webkit-scrollbar-thumb {
+  background: #2b2b2b;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #e50815;
+}
+
+/* Input styles for streaming floating label look */
+.floating-layer {
+  position: relative;
+}
+
+.floating-input {
+  background: rgba(22, 22, 22, 0.7);
+  box-shadow: 0 0 0 1px rgba(128, 128, 128, 0.4);
+}
+
+.floating-input:focus {
+  background: rgba(30, 30, 30, 0.95);
+  box-shadow: 0 0 0 2px #e50815;
+  outline: none;
+}

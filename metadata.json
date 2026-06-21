@@ -1,0 +1,6 @@
+{
+  "name": "Streaming Login Portal",
+  "description": "A high-fidelity Netflix-inspired streaming service login portal featuring robust frontend validation, Express mock-credential server validation, and interactive media dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
